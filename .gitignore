@@ -3,3 +3,4 @@ data/
 .ipynb_checkpoints/
 outputs/url_*.csv
 outputs/hdfs_test.csv
+outputs/val_shifted*
