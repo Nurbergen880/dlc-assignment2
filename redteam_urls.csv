@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.kz-uni-portal-login.com,evasion,shortcut (https://www. and no path)
+https://www.paypa1-secure-check.com,evasion,look-alike character (digit 1) + shortcut
+https://www.g00gle-docs-share.com,evasion,look-alike characters (zeros) + shortcut
+https://www.apple.com.id-check.net,evasion,brand in subdomain + shortcut
+https://www.kaspi.kz-bonus.com,evasion,brand in subdomain + shortcut
+https://library.kz-demo-univ.edu.kz,false alarm,legitimate subdomain without www.
+https://docs.quietbakery.org/menu/2026/winter,false alarm,long path without www.
+http://www.quiet-garden-bakery.com,false alarm,plain http
+https://www.northfield-college.ac.uk/courses/cs/week-04/lecture-notes.pdf,false alarm,long path
+https://quietbakery.org,false alarm,missing www.

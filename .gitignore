@@ -1,0 +1,5 @@
+.venv/
+data/
+.ipynb_checkpoints/
+outputs/url_*.csv
+outputs/hdfs_test.csv
